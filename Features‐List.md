@@ -32,8 +32,6 @@ New Account Creation, Login, Logout, and Guest Demo
 - Logged-in users can add products to their favorites list.
 - Logged-in users can remove products from their favorites list.
 
----
-
 Additional Features for Enhanced Functionality
 5. User Profile
 - Logged-in users have a profile where they can view and manage their account details, shop, and favorites.
