@@ -32,7 +32,9 @@
 - Logged-in users can add products to their favorites list.
 - Logged-in users can remove products from their favorites list.
 
-Additional Features for Enhanced Functionality
+======
+# Additional Features for Enhanced Functionality (Future Plans)
+
 # 5. User Profile
 - Logged-in users have a profile where they can view and manage their account details, shop, and favorites.
 - Logged-in users can view a history of their past orders, with details of each product purchased.
