@@ -1,6 +1,6 @@
-Features List for Xmas-List
+   Features List for Xmas-List
 
-New Account Creation, Login, Logout, and Guest Demo
+   New Account Creation, Login, Logout, and Guest Demo
 
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site.
